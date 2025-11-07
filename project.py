@@ -23,6 +23,7 @@ y_encoded = le.fit_transform(y)
 
 # Scale features
 scaler = StandardScaler()
+
 X_scaled = scaler.fit_transform(X)
 
 # Split data for training
